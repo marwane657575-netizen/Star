@@ -1,0 +1,6 @@
+{
+  "name": "مسيرة نجم",
+  "description": "لعبة مسيرة لاعب كرة قدم احترافية تشمل كل دوريات وأندية العالم، سوق الانتقالات والتفاوض، مباريات تفاعلية حية، سوشيال ميديا، رعايات، ومنتخبات وطنية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
